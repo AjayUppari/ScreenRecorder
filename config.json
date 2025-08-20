@@ -1,0 +1,7 @@
+{
+    "buffer_duration_minutes": 10,
+    "fps": 10,
+    "output_format": "mp4",
+    "quality": "optimized",
+    "show_cursor": true
+}
